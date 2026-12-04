@@ -1,18 +1,18 @@
 {
   "schema": "etf-feed-v2",
-  "collected_at": "2026-12-04T15:37:48.463311+08:00",
+  "collected_at": "2026-12-04T16:41:24.096158+08:00",
   "slot": "other",
   "quotes": {
     "588940": {
       "price": 0.705,
       "prev_close": 0.716,
-      "quote_time": "2026-12-04T15:37:28+08:00",
+      "quote_time": "2026-12-04T16:14:58+08:00",
       "source": "tencent_fallback",
       "volume": 4333968.0,
       "turnover_cny": null,
       "code": "588940",
       "pct_change": -1.536,
-      "age_minutes": 0.34,
+      "age_minutes": 26.43,
       "is_fresh": true,
       "during_exchange_session": false,
       "state": "outside_exchange_session",
@@ -22,13 +22,13 @@
     "513650": {
       "price": 1.917,
       "prev_close": 1.945,
-      "quote_time": "2026-12-04T15:37:45+08:00",
+      "quote_time": "2026-12-04T16:14:45+08:00",
       "source": "tencent_fallback",
       "volume": 2188820.0,
       "turnover_cny": null,
       "code": "513650",
       "pct_change": -1.44,
-      "age_minutes": 0.06,
+      "age_minutes": 26.65,
       "is_fresh": true,
       "during_exchange_session": false,
       "state": "outside_exchange_session",
@@ -225,35 +225,35 @@
   "us": {
     "es": {
       "symbol": "ES=F",
-      "price": 7340.0,
-      "bar_time": "2026-12-04T02:25:00-05:00",
+      "price": 7335.75,
+      "bar_time": "2026-12-04T03:30:00-05:00",
       "source": "yfinance_unofficial",
       "bar_interval": "5m",
-      "previous_bar_close": 7335.25,
-      "change_vs_prev_bar_pct": 0.065,
-      "age_minutes": 12.8,
+      "previous_bar_close": 7334.5,
+      "change_vs_prev_bar_pct": 0.017,
+      "age_minutes": 11.4,
       "is_fresh": true
     },
     "vix": {
       "symbol": "^VIX",
-      "price": 18.45,
-      "bar_time": "2026-12-03T15:10:00-06:00",
+      "price": 21.45,
+      "bar_time": "2026-12-04T02:25:00-06:00",
       "source": "yfinance_unofficial",
       "bar_interval": "5m",
-      "previous_bar_close": 18.46,
-      "change_vs_prev_bar_pct": -0.054,
-      "age_minutes": 627.8,
-      "is_fresh": false
+      "previous_bar_close": 21.42,
+      "change_vs_prev_bar_pct": 0.14,
+      "age_minutes": 16.4,
+      "is_fresh": true
     },
     "usdcny": {
       "symbol": "CNY=X",
-      "price": 6.6709,
-      "bar_time": "2026-12-04T07:35:00+00:00",
+      "price": 6.6679,
+      "bar_time": "2026-12-04T08:40:00+00:00",
       "source": "yfinance_unofficial",
       "bar_interval": "5m",
-      "previous_bar_close": 6.6711,
-      "change_vs_prev_bar_pct": -0.003,
-      "age_minutes": 2.8,
+      "previous_bar_close": 6.6682,
+      "change_vs_prev_bar_pct": -0.004,
+      "age_minutes": 1.4,
       "is_fresh": true
     },
     "tnx": {
@@ -264,7 +264,7 @@
       "bar_interval": "5m",
       "previous_bar_close": 5.064,
       "change_vs_prev_bar_pct": 0.237,
-      "age_minutes": 702.8,
+      "age_minutes": 766.4,
       "is_fresh": false
     },
     "semis": {
@@ -275,18 +275,18 @@
       "bar_interval": "1d",
       "previous_bar_close": 9626.7998,
       "change_vs_prev_bar_pct": 3.9,
-      "age_minutes": 1597.8,
+      "age_minutes": 1661.4,
       "is_fresh": true
     },
     "es_daily": {
       "symbol": "ES=F",
-      "price": 7340.0,
+      "price": 7335.25,
       "bar_time": "2026-12-04T00:00:00-05:00",
       "source": "yfinance_unofficial",
       "bar_interval": "1d",
       "previous_bar_close": 7415.5,
-      "change_vs_prev_bar_pct": -1.018,
-      "age_minutes": 157.8,
+      "change_vs_prev_bar_pct": -1.082,
+      "age_minutes": 221.4,
       "is_fresh": true
     },
     "spx": {
