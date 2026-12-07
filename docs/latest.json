@@ -1,6 +1,6 @@
 {
   "schema": "etf-feed-v2",
-  "collected_at": "2026-12-07T16:58:02.595039+08:00",
+  "collected_at": "2026-12-07T17:37:21.127916+08:00",
   "slot": "other",
   "quotes": {
     "588940": {
@@ -12,8 +12,8 @@
       "turnover_cny": null,
       "code": "588940",
       "pct_change": -2.553,
-      "age_minutes": 43.26,
-      "is_fresh": true,
+      "age_minutes": 82.57,
+      "is_fresh": false,
       "during_exchange_session": false,
       "state": "outside_exchange_session",
       "iopv": null,
@@ -28,8 +28,8 @@
       "turnover_cny": null,
       "code": "513650",
       "pct_change": -0.835,
-      "age_minutes": 43.46,
-      "is_fresh": true,
+      "age_minutes": 82.77,
+      "is_fresh": false,
       "during_exchange_session": false,
       "state": "outside_exchange_session",
       "iopv": null,
@@ -217,35 +217,35 @@
   "us": {
     "es": {
       "symbol": "ES=F",
-      "price": 7299.5,
-      "bar_time": "2026-12-07T03:45:00-05:00",
+      "price": 7319.0,
+      "bar_time": "2026-12-07T04:25:00-05:00",
       "source": "yfinance_unofficial",
       "bar_interval": "5m",
-      "previous_bar_close": 7297.5,
-      "change_vs_prev_bar_pct": 0.027,
-      "age_minutes": 13.0,
+      "previous_bar_close": 7319.5,
+      "change_vs_prev_bar_pct": -0.007,
+      "age_minutes": 12.4,
       "is_fresh": true
     },
     "vix": {
       "symbol": "^VIX",
-      "price": 22.06,
-      "bar_time": "2026-12-07T02:40:00-06:00",
+      "price": 21.46,
+      "bar_time": "2026-12-07T03:20:00-06:00",
       "source": "yfinance_unofficial",
       "bar_interval": "5m",
-      "previous_bar_close": 21.96,
-      "change_vs_prev_bar_pct": 0.455,
-      "age_minutes": 18.0,
+      "previous_bar_close": 21.7,
+      "change_vs_prev_bar_pct": -1.106,
+      "age_minutes": 17.4,
       "is_fresh": true
     },
     "usdcny": {
       "symbol": "CNY=X",
-      "price": 6.6652,
-      "bar_time": "2026-12-07T08:55:00+00:00",
+      "price": 6.6653,
+      "bar_time": "2026-12-07T09:35:00+00:00",
       "source": "yfinance_unofficial",
       "bar_interval": "5m",
-      "previous_bar_close": 6.6647,
-      "change_vs_prev_bar_pct": 0.008,
-      "age_minutes": 3.0,
+      "previous_bar_close": 6.6542,
+      "change_vs_prev_bar_pct": 0.167,
+      "age_minutes": 2.4,
       "is_fresh": true
     },
     "tnx": {
@@ -256,7 +256,7 @@
       "bar_interval": "5m",
       "previous_bar_close": 5.026,
       "change_vs_prev_bar_pct": -0.08,
-      "age_minutes": 3663.0,
+      "age_minutes": 3702.4,
       "is_fresh": false
     },
     "semis": {
@@ -267,18 +267,18 @@
       "bar_interval": "1d",
       "previous_bar_close": 10002.29004,
       "change_vs_prev_bar_pct": -6.397,
-      "age_minutes": 4558.0,
+      "age_minutes": 4597.4,
       "is_fresh": false
     },
     "es_daily": {
       "symbol": "ES=F",
-      "price": 7299.5,
+      "price": 7318.75,
       "bar_time": "2026-12-07T00:00:00-05:00",
       "source": "yfinance_unofficial",
       "bar_interval": "1d",
       "previous_bar_close": 7305.0,
-      "change_vs_prev_bar_pct": -0.075,
-      "age_minutes": 238.0,
+      "change_vs_prev_bar_pct": 0.188,
+      "age_minutes": 277.4,
       "is_fresh": true
     },
     "spx": {
@@ -290,11 +290,13 @@
     }
   },
   "errors": [
-    "588940: eastmoney: 502 Server Error: Bad Gateway for url: https://push2.eastmoney.com/api/qt/stock/get?secid=1.588940&fltt=2&fields=f2%2Cf5%2Cf6%2Cf1",
-    "588940 etf_daily: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+    "588940: eastmoney: missing price, prior close or original timestamp",
+    "588940: tencent: quote is stale",
+    "588940 etf_daily: insufficient daily bars",
     "588940 etf_daily_tencent: Tencent daily K-line unavailable",
-    "513650: eastmoney: 502 Server Error: Bad Gateway for url: https://push2.eastmoney.com/api/qt/stock/get?secid=1.513650&fltt=2&fields=f2%2Cf5%2Cf6%2Cf1",
-    "513650 etf_daily: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+    "513650: eastmoney: missing price, prior close or original timestamp",
+    "513650: tencent: quote is stale",
+    "513650 etf_daily: insufficient daily bars",
     "513650 etf_daily_tencent: Tencent daily K-line unavailable"
   ],
   "warnings": [
@@ -342,8 +344,8 @@
     "legacy_chatgpt_history": "NOT_IMPORTED_NOT_OVERWRITTEN"
   },
   "health": {
-    "etf_588940_fresh": true,
-    "etf_513650_fresh": true,
+    "etf_588940_fresh": false,
+    "etf_513650_fresh": false,
     "spx_close_available": true,
     "es_available": true,
     "verified_iopv_available": false
