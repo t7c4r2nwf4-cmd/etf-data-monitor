@@ -1,47 +1,43 @@
 {
   "schema": "etf-feed-v2",
-  "collected_at": "2026-12-17T02:54:40.050693+08:00",
-  "slot": "other",
+  "collected_at": "2026-12-17T13:52:47.355830+08:00",
+  "slot": "14",
   "quotes": {
     "588940": {
-      "price": 0.695,
+      "price": 0.696,
       "prev_close": 0.695,
-      "quote_time": "2026-12-16T16:14:59+08:00",
+      "quote_time": "2026-12-17T13:52:46+08:00",
       "source": "tencent_fallback",
-      "volume": 3314765.0,
+      "volume": 2584635.0,
       "turnover_cny": null,
       "code": "588940",
-      "pct_change": 0.0,
-      "age_minutes": 639.68,
-      "is_fresh": false,
-      "during_exchange_session": false,
-      "state": "outside_exchange_session",
+      "pct_change": 0.144,
+      "age_minutes": 0.02,
+      "is_fresh": true,
+      "during_exchange_session": true,
+      "state": "fresh_during_session",
       "iopv": null,
       "premium_pct": null
     },
     "513650": {
-      "price": 1.872,
-      "prev_close": 1.901,
-      "quote_time": "2026-12-16T16:14:46+08:00",
+      "price": 1.875,
+      "prev_close": 1.872,
+      "quote_time": "2026-12-17T13:52:53+08:00",
       "source": "tencent_fallback",
-      "volume": 1866368.0,
+      "volume": 705349.0,
       "turnover_cny": null,
       "code": "513650",
-      "pct_change": -1.526,
-      "age_minutes": 639.9,
+      "pct_change": 0.16,
+      "age_minutes": -0.09,
       "is_fresh": false,
-      "during_exchange_session": false,
-      "state": "outside_exchange_session",
+      "during_exchange_session": true,
+      "state": "stale_during_session",
       "iopv": null,
       "premium_pct": null
     }
   },
   "daily": {
     "588940": [
-      {
-        "date": "2026-11-16",
-        "close": 0.63
-      },
       {
         "date": "2026-11-17",
         "close": 0.635
@@ -125,13 +121,13 @@
       {
         "date": "2026-12-15",
         "close": 0.695
+      },
+      {
+        "date": "2026-12-17",
+        "close": 0.696
       }
     ],
     "513650": [
-      {
-        "date": "2026-11-16",
-        "close": 1.954
-      },
       {
         "date": "2026-11-17",
         "close": 1.93
@@ -215,6 +211,10 @@
       {
         "date": "2026-12-15",
         "close": 1.901
+      },
+      {
+        "date": "2026-12-17",
+        "close": 1.873
       }
     ]
   },
@@ -225,93 +225,115 @@
   "us": {
     "es": {
       "symbol": "ES=F",
-      "price": 7015.75,
-      "bar_time": "2026-12-16T13:40:00-05:00",
+      "price": 7076.5,
+      "bar_time": "2026-12-17T00:40:00-05:00",
       "source": "yfinance_unofficial",
       "bar_interval": "5m",
-      "previous_bar_close": 7018.25,
-      "change_vs_prev_bar_pct": -0.036,
-      "age_minutes": 14.7,
+      "previous_bar_close": 7076.25,
+      "change_vs_prev_bar_pct": 0.004,
+      "age_minutes": 12.8,
       "is_fresh": true
     },
     "vix": {
       "symbol": "^VIX",
-      "price": 23.85,
-      "bar_time": "2026-12-16T12:35:00-06:00",
+      "price": 23.75,
+      "bar_time": "2026-12-16T15:10:00-06:00",
       "source": "yfinance_unofficial",
       "bar_interval": "5m",
-      "previous_bar_close": 24.03,
-      "change_vs_prev_bar_pct": -0.749,
-      "age_minutes": 19.7,
-      "is_fresh": true
+      "previous_bar_close": 23.72,
+      "change_vs_prev_bar_pct": 0.126,
+      "age_minutes": 522.8,
+      "is_fresh": false
     },
     "usdcny": {
       "symbol": "CNY=X",
-      "price": 6.7105,
-      "bar_time": "2026-12-16T18:50:00+00:00",
+      "price": 6.7143,
+      "bar_time": "2026-12-17T05:50:00+00:00",
       "source": "yfinance_unofficial",
       "bar_interval": "5m",
-      "previous_bar_close": 6.7004,
-      "change_vs_prev_bar_pct": 0.151,
-      "age_minutes": 4.7,
+      "previous_bar_close": 6.7145,
+      "change_vs_prev_bar_pct": -0.003,
+      "age_minutes": 2.8,
       "is_fresh": true
     },
     "tnx": {
       "symbol": "^TNX",
-      "price": 4.889,
-      "bar_time": "2026-12-16T12:35:00-06:00",
+      "price": 4.895,
+      "bar_time": "2026-12-16T13:55:00-06:00",
       "source": "yfinance_unofficial",
       "bar_interval": "5m",
-      "previous_bar_close": 4.887,
+      "previous_bar_close": 4.893,
       "change_vs_prev_bar_pct": 0.041,
-      "age_minutes": 19.7,
-      "is_fresh": true
+      "age_minutes": 597.8,
+      "is_fresh": false
     },
     "semis": {
       "symbol": "^SOX",
-      "price": 9331.22949,
+      "price": 9369.92969,
       "bar_time": "2026-12-16T00:00:00-05:00",
       "source": "yfinance_unofficial",
       "bar_interval": "1d",
       "previous_bar_close": 8840.19043,
-      "change_vs_prev_bar_pct": 5.555,
-      "age_minutes": 834.7,
+      "change_vs_prev_bar_pct": 5.992,
+      "age_minutes": 1492.8,
       "is_fresh": true
     },
     "es_daily": {
       "symbol": "ES=F",
-      "price": 7015.75,
-      "bar_time": "2026-12-16T00:00:00-05:00",
+      "price": 7076.5,
+      "bar_time": "2026-12-17T00:00:00-05:00",
       "source": "yfinance_unofficial",
       "bar_interval": "1d",
-      "previous_bar_close": 6899.0,
-      "change_vs_prev_bar_pct": 1.692,
-      "age_minutes": 834.7,
+      "previous_bar_close": 6972.25,
+      "change_vs_prev_bar_pct": 1.495,
+      "age_minutes": 52.8,
       "is_fresh": true
     },
     "spx": {
       "source": "yfinance_post_close_reference",
-      "bar_time": "2026-12-15",
-      "price": 6893.45996,
-      "previous_bar_close": 6984.58008,
-      "change_vs_prev_bar_pct": -1.305
+      "bar_time": "2026-12-16",
+      "price": 6974.08008,
+      "previous_bar_close": 6893.45996,
+      "change_vs_prev_bar_pct": 1.17
     }
   },
   "errors": [
-    "588940: eastmoney: missing price, prior close or original timestamp",
-    "588940: tencent: quote is stale",
-    "588940 etf_daily: insufficient daily bars",
+    "588940: eastmoney: 502 Server Error: Bad Gateway for url: https://push2.eastmoney.com/api/qt/stock/get?secid=1.588940&fltt=2&fields=f2%2Cf5%2Cf6%2Cf1",
+    "588940 etf_daily: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
     "588940 etf_daily_tencent: Tencent daily K-line unavailable",
-    "513650: eastmoney: missing price, prior close or original timestamp",
+    "513650: eastmoney: 502 Server Error: Bad Gateway for url: https://push2.eastmoney.com/api/qt/stock/get?secid=1.513650&fltt=2&fields=f2%2Cf5%2Cf6%2Cf1",
     "513650: tencent: quote is stale",
-    "513650 etf_daily: insufficient daily bars",
+    "513650 etf_daily: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
     "513650 etf_daily_tencent: Tencent daily K-line unavailable"
   ],
   "warnings": [
     "PUBLIC QUOTES MAY BE DELAYED",
     "Unverified IOPV is intentionally null; never infer current premium."
   ],
-  "new_predictions": [],
+  "new_predictions": [
+    {
+      "id": "2026-12-17-14-SPX",
+      "market": "SPX",
+      "slot": "14",
+      "created_at": "2026-12-17T13:52:47.355830+08:00",
+      "target_session": "2026-12-17",
+      "source": "MACHINE_NOT_CHATGPT",
+      "direction": "涨",
+      "strength_unvalidated_pct": 54,
+      "model": "unvalidated_momentum_baseline_v2"
+    },
+    {
+      "id": "2026-12-17-14-588940",
+      "market": "588940",
+      "slot": "14",
+      "created_at": "2026-12-17T13:52:47.355830+08:00",
+      "target_session": "2026-12-18",
+      "source": "MACHINE_NOT_CHATGPT",
+      "direction": "涨",
+      "strength_unvalidated_pct": 57,
+      "model": "unvalidated_momentum_baseline_v2"
+    }
+  ],
   "new_settlements": [],
   "stats": {
     "SPX_09": {
@@ -326,7 +348,7 @@
       "wins": 0,
       "losses": 0,
       "accuracy_pct": null,
-      "locked": 0
+      "locked": 1
     },
     "588940_09": {
       "settled": 0,
@@ -340,7 +362,7 @@
       "wins": 0,
       "losses": 0,
       "accuracy_pct": null,
-      "locked": 0
+      "locked": 1
     },
     "paper_t": {
       "closed": 0,
@@ -352,7 +374,7 @@
     "legacy_chatgpt_history": "NOT_IMPORTED_NOT_OVERWRITTEN"
   },
   "health": {
-    "etf_588940_fresh": false,
+    "etf_588940_fresh": true,
     "etf_513650_fresh": false,
     "spx_close_available": true,
     "es_available": true,
