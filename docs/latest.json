@@ -1,47 +1,43 @@
 {
   "schema": "etf-feed-v2",
-  "collected_at": "2026-12-17T23:02:58.443011+08:00",
+  "collected_at": "2026-12-18T13:23:45.949785+08:00",
   "slot": "other",
   "quotes": {
     "588940": {
-      "price": 0.693,
-      "prev_close": 0.695,
-      "quote_time": "2026-12-17T16:14:47+08:00",
+      "price": 0.694,
+      "prev_close": 0.693,
+      "quote_time": "2026-12-18T13:23:55+08:00",
       "source": "tencent_fallback",
-      "volume": 2991689.0,
+      "volume": 2055249.0,
       "turnover_cny": null,
       "code": "588940",
-      "pct_change": -0.288,
-      "age_minutes": 408.19,
+      "pct_change": 0.144,
+      "age_minutes": -0.15,
       "is_fresh": false,
-      "during_exchange_session": false,
-      "state": "outside_exchange_session",
+      "during_exchange_session": true,
+      "state": "stale_during_session",
       "iopv": null,
       "premium_pct": null
     },
     "513650": {
-      "price": 1.876,
-      "prev_close": 1.872,
-      "quote_time": "2026-12-17T16:14:50+08:00",
+      "price": 1.888,
+      "prev_close": 1.876,
+      "quote_time": "2026-12-18T13:24:02+08:00",
       "source": "tencent_fallback",
-      "volume": 1004958.0,
+      "volume": 1122453.0,
       "turnover_cny": null,
       "code": "513650",
-      "pct_change": 0.214,
-      "age_minutes": 408.14,
+      "pct_change": 0.64,
+      "age_minutes": -0.27,
       "is_fresh": false,
-      "during_exchange_session": false,
-      "state": "outside_exchange_session",
+      "during_exchange_session": true,
+      "state": "stale_during_session",
       "iopv": null,
       "premium_pct": null
     }
   },
   "daily": {
     "588940": [
-      {
-        "date": "2026-11-17",
-        "close": 0.635
-      },
       {
         "date": "2026-11-18",
         "close": 0.648
@@ -127,15 +123,11 @@
         "close": 0.695
       },
       {
-        "date": "2026-12-17",
-        "close": 0.693
+        "date": "2026-12-18",
+        "close": 0.695
       }
     ],
     "513650": [
-      {
-        "date": "2026-11-17",
-        "close": 1.93
-      },
       {
         "date": "2026-11-18",
         "close": 1.935
@@ -221,8 +213,8 @@
         "close": 1.872
       },
       {
-        "date": "2026-12-17",
-        "close": 1.876
+        "date": "2026-12-18",
+        "close": 1.89
       }
     ]
   },
@@ -233,80 +225,80 @@
   "us": {
     "es": {
       "symbol": "ES=F",
-      "price": 7170.5,
-      "bar_time": "2026-12-17T09:50:00-05:00",
+      "price": 7235.25,
+      "bar_time": "2026-12-18T00:10:00-05:00",
       "source": "yfinance_unofficial",
       "bar_interval": "5m",
-      "previous_bar_close": 7173.25,
-      "change_vs_prev_bar_pct": -0.038,
-      "age_minutes": 13.0,
+      "previous_bar_close": 7233.5,
+      "change_vs_prev_bar_pct": 0.024,
+      "age_minutes": 13.8,
       "is_fresh": true
     },
     "vix": {
       "symbol": "^VIX",
-      "price": 21.37,
-      "bar_time": "2026-12-17T08:45:00-06:00",
+      "price": 20.39,
+      "bar_time": "2026-12-17T15:10:00-06:00",
       "source": "yfinance_unofficial",
       "bar_interval": "5m",
-      "previous_bar_close": 21.6,
-      "change_vs_prev_bar_pct": -1.065,
-      "age_minutes": 18.0,
-      "is_fresh": true
+      "previous_bar_close": 20.3,
+      "change_vs_prev_bar_pct": 0.443,
+      "age_minutes": 493.8,
+      "is_fresh": false
     },
     "usdcny": {
       "symbol": "CNY=X",
-      "price": 6.6958,
-      "bar_time": "2026-12-17T14:55:00+00:00",
+      "price": 6.7052,
+      "bar_time": "2026-12-18T05:20:00+00:00",
       "source": "yfinance_unofficial",
       "bar_interval": "5m",
-      "previous_bar_close": 6.6958,
-      "change_vs_prev_bar_pct": 0.0,
-      "age_minutes": 8.0,
+      "previous_bar_close": 6.7054,
+      "change_vs_prev_bar_pct": -0.003,
+      "age_minutes": 3.8,
       "is_fresh": true
     },
     "tnx": {
       "symbol": "^TNX",
-      "price": 4.983,
-      "bar_time": "2026-12-17T08:45:00-06:00",
+      "price": 4.971,
+      "bar_time": "2026-12-17T13:55:00-06:00",
       "source": "yfinance_unofficial",
       "bar_interval": "5m",
-      "previous_bar_close": 4.975,
-      "change_vs_prev_bar_pct": 0.161,
-      "age_minutes": 18.0,
-      "is_fresh": true
+      "previous_bar_close": 4.973,
+      "change_vs_prev_bar_pct": -0.04,
+      "age_minutes": 568.8,
+      "is_fresh": false
     },
     "semis": {
       "symbol": "^SOX",
-      "price": 9919.12988,
+      "price": 10180.03027,
       "bar_time": "2026-12-17T00:00:00-05:00",
       "source": "yfinance_unofficial",
       "bar_interval": "1d",
       "previous_bar_close": 9369.92969,
-      "change_vs_prev_bar_pct": 5.861,
-      "age_minutes": 603.0,
+      "change_vs_prev_bar_pct": 8.646,
+      "age_minutes": 1463.8,
       "is_fresh": true
     },
     "es_daily": {
       "symbol": "ES=F",
-      "price": 7170.5,
-      "bar_time": "2026-12-17T00:00:00-05:00",
+      "price": 7235.25,
+      "bar_time": "2026-12-18T00:00:00-05:00",
       "source": "yfinance_unofficial",
       "bar_interval": "1d",
-      "previous_bar_close": 6972.25,
-      "change_vs_prev_bar_pct": 2.843,
-      "age_minutes": 603.0,
+      "previous_bar_close": 7196.25,
+      "change_vs_prev_bar_pct": 0.542,
+      "age_minutes": 23.8,
       "is_fresh": true
     },
     "spx": {
       "source": "yfinance_post_close_reference",
-      "bar_time": "2026-12-16",
-      "price": 6974.08008,
-      "previous_bar_close": 6893.45996,
-      "change_vs_prev_bar_pct": 1.17
+      "bar_time": "2026-12-17",
+      "price": 7196.6001,
+      "previous_bar_close": 6974.08008,
+      "change_vs_prev_bar_pct": 3.191
     }
   },
   "errors": [
-    "588940: eastmoney: missing price, prior close or original timestamp",
+    "588940: eastmoney: HTTPSConnectionPool(host='push2.eastmoney.com', port=443): Read timed out. (read timeout=12)",
     "588940: tencent: quote is stale",
     "588940 etf_daily: insufficient daily bars",
     "588940 etf_daily_tencent: Tencent daily K-line unavailable",
@@ -320,7 +312,20 @@
     "Unverified IOPV is intentionally null; never infer current premium."
   ],
   "new_predictions": [],
-  "new_settlements": [],
+  "new_settlements": [
+    {
+      "id": "settle-2026-12-17-14-SPX",
+      "prediction_id": "2026-12-17-14-SPX",
+      "market": "SPX",
+      "slot": "14",
+      "target_session": "2026-12-17",
+      "prediction": "涨",
+      "actual": "涨",
+      "correct": true,
+      "settled_at": "2026-12-18T13:23:45.949785+08:00",
+      "source": "yfinance_post_close_reference"
+    }
+  ],
   "stats": {
     "SPX_09": {
       "settled": 0,
@@ -330,10 +335,10 @@
       "locked": 0
     },
     "SPX_14": {
-      "settled": 0,
-      "wins": 0,
+      "settled": 1,
+      "wins": 1,
       "losses": 0,
-      "accuracy_pct": null,
+      "accuracy_pct": 100.0,
       "locked": 1
     },
     "588940_09": {

@@ -1,0 +1,1 @@
+{"actual": "涨", "correct": true, "id": "settle-2026-12-17-14-SPX", "market": "SPX", "prediction": "涨", "prediction_id": "2026-12-17-14-SPX", "settled_at": "2026-12-18T13:23:45.949785+08:00", "slot": "14", "source": "yfinance_post_close_reference", "target_session": "2026-12-17"}
