@@ -1,1 +1,2 @@
 {"actual": "涨", "correct": true, "id": "settle-2026-12-17-14-SPX", "market": "SPX", "prediction": "涨", "prediction_id": "2026-12-17-14-SPX", "settled_at": "2026-12-18T13:23:45.949785+08:00", "slot": "14", "source": "yfinance_post_close_reference", "target_session": "2026-12-17"}
+{"actual": "涨", "correct": true, "id": "settle-2026-12-17-14-588940", "market": "588940", "prediction": "涨", "prediction_id": "2026-12-17-14-588940", "settled_at": "2026-12-21T13:40:48.050384+08:00", "slot": "14", "source": "etf_daily_yahoo", "target_session": "2026-12-18"}
