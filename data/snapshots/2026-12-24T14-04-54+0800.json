@@ -1,0 +1,353 @@
+{
+  "schema": "etf-feed-v2",
+  "collected_at": "2026-12-24T14:04:54.253576+08:00",
+  "slot": "other",
+  "quotes": {
+    "588940": {
+      "price": 0.645,
+      "prev_close": 0.643,
+      "quote_time": "2026-12-24T14:04:55+08:00",
+      "source": "tencent_fallback",
+      "volume": 2245571.0,
+      "turnover_cny": null,
+      "code": "588940",
+      "pct_change": 0.311,
+      "age_minutes": -0.01,
+      "is_fresh": false,
+      "during_exchange_session": true,
+      "state": "stale_during_session",
+      "iopv": null,
+      "premium_pct": null
+    },
+    "513650": {
+      "price": 1.949,
+      "prev_close": 1.922,
+      "quote_time": "2026-12-24T14:05:00+08:00",
+      "source": "tencent_fallback",
+      "volume": 1351640.0,
+      "turnover_cny": null,
+      "code": "513650",
+      "pct_change": 1.405,
+      "age_minutes": -0.1,
+      "is_fresh": false,
+      "during_exchange_session": true,
+      "state": "stale_during_session",
+      "iopv": null,
+      "premium_pct": null
+    }
+  },
+  "daily": {
+    "588940": [
+      {
+        "date": "2026-11-24",
+        "close": 0.646
+      },
+      {
+        "date": "2026-11-25",
+        "close": 0.614
+      },
+      {
+        "date": "2026-11-26",
+        "close": 0.605
+      },
+      {
+        "date": "2026-11-27",
+        "close": 0.719
+      },
+      {
+        "date": "2026-11-30",
+        "close": 0.735
+      },
+      {
+        "date": "2026-12-01",
+        "close": 0.71
+      },
+      {
+        "date": "2026-12-02",
+        "close": 0.724
+      },
+      {
+        "date": "2026-12-03",
+        "close": 0.716
+      },
+      {
+        "date": "2026-12-04",
+        "close": 0.705
+      },
+      {
+        "date": "2026-12-07",
+        "close": 0.687
+      },
+      {
+        "date": "2026-12-08",
+        "close": 0.709
+      },
+      {
+        "date": "2026-12-09",
+        "close": 0.716
+      },
+      {
+        "date": "2026-12-10",
+        "close": 0.719
+      },
+      {
+        "date": "2026-12-11",
+        "close": 0.698
+      },
+      {
+        "date": "2026-12-14",
+        "close": 0.69
+      },
+      {
+        "date": "2026-12-15",
+        "close": 0.695
+      },
+      {
+        "date": "2026-12-16",
+        "close": 0.695
+      },
+      {
+        "date": "2026-12-17",
+        "close": 0.693
+      },
+      {
+        "date": "2026-12-18",
+        "close": 0.6946
+      },
+      {
+        "date": "2026-12-22",
+        "close": 0.66
+      },
+      {
+        "date": "2026-12-24",
+        "close": 0.648
+      }
+    ],
+    "513650": [
+      {
+        "date": "2026-11-24",
+        "close": 1.889
+      },
+      {
+        "date": "2026-11-25",
+        "close": 1.846
+      },
+      {
+        "date": "2026-11-26",
+        "close": 1.864
+      },
+      {
+        "date": "2026-11-27",
+        "close": 1.908
+      },
+      {
+        "date": "2026-11-30",
+        "close": 1.92
+      },
+      {
+        "date": "2026-12-01",
+        "close": 1.909
+      },
+      {
+        "date": "2026-12-02",
+        "close": 1.928
+      },
+      {
+        "date": "2026-12-03",
+        "close": 1.945
+      },
+      {
+        "date": "2026-12-04",
+        "close": 1.917
+      },
+      {
+        "date": "2026-12-07",
+        "close": 1.901
+      },
+      {
+        "date": "2026-12-08",
+        "close": 1.918
+      },
+      {
+        "date": "2026-12-09",
+        "close": 1.905
+      },
+      {
+        "date": "2026-12-10",
+        "close": 1.911
+      },
+      {
+        "date": "2026-12-11",
+        "close": 1.873
+      },
+      {
+        "date": "2026-12-14",
+        "close": 1.9
+      },
+      {
+        "date": "2026-12-15",
+        "close": 1.901
+      },
+      {
+        "date": "2026-12-16",
+        "close": 1.872
+      },
+      {
+        "date": "2026-12-17",
+        "close": 1.876
+      },
+      {
+        "date": "2026-12-21",
+        "close": 1.777
+      },
+      {
+        "date": "2026-12-22",
+        "close": 1.93
+      },
+      {
+        "date": "2026-12-24",
+        "close": 1.95
+      }
+    ]
+  },
+  "daily_source": {
+    "588940": "etf_daily_yahoo",
+    "513650": "etf_daily_yahoo"
+  },
+  "us": {
+    "es": {
+      "symbol": "ES=F",
+      "price": 7454.75,
+      "bar_time": "2026-12-23T23:55:00-05:00",
+      "source": "yfinance_unofficial",
+      "bar_interval": "5m",
+      "previous_bar_close": 7454.5,
+      "change_vs_prev_bar_pct": 0.003,
+      "age_minutes": 69.9,
+      "is_fresh": false
+    },
+    "vix": {
+      "symbol": "^VIX",
+      "price": 15.68,
+      "bar_time": "2026-12-23T15:10:00-06:00",
+      "source": "yfinance_unofficial",
+      "bar_interval": "5m",
+      "previous_bar_close": 15.7,
+      "change_vs_prev_bar_pct": -0.127,
+      "age_minutes": 534.9,
+      "is_fresh": false
+    },
+    "usdcny": {
+      "symbol": "CNY=X",
+      "price": 6.681,
+      "bar_time": "2026-12-24T06:05:00+00:00",
+      "source": "yfinance_unofficial",
+      "bar_interval": "5m",
+      "previous_bar_close": 6.6808,
+      "change_vs_prev_bar_pct": 0.003,
+      "age_minutes": -0.1,
+      "is_fresh": false
+    },
+    "tnx": {
+      "symbol": "^TNX",
+      "price": 5.028,
+      "bar_time": "2026-12-23T13:55:00-06:00",
+      "source": "yfinance_unofficial",
+      "bar_interval": "5m",
+      "previous_bar_close": 5.03,
+      "change_vs_prev_bar_pct": -0.04,
+      "age_minutes": 609.9,
+      "is_fresh": false
+    },
+    "semis": {
+      "symbol": "^SOX",
+      "price": 9831.26953,
+      "bar_time": "2026-12-23T00:00:00-05:00",
+      "source": "yfinance_unofficial",
+      "bar_interval": "1d",
+      "previous_bar_close": 9662.63965,
+      "change_vs_prev_bar_pct": 1.745,
+      "age_minutes": 1504.9,
+      "is_fresh": true
+    },
+    "es_daily": {
+      "symbol": "ES=F",
+      "price": 7459.0,
+      "bar_time": "2026-12-24T00:00:00-05:00",
+      "source": "yfinance_unofficial",
+      "bar_interval": "1d",
+      "previous_bar_close": 7441.5,
+      "change_vs_prev_bar_pct": 0.235,
+      "age_minutes": 64.9,
+      "is_fresh": true
+    },
+    "spx": {
+      "source": "yfinance_post_close_reference",
+      "bar_time": "2026-12-23",
+      "price": 7378.43994,
+      "previous_bar_close": 7318.06982,
+      "change_vs_prev_bar_pct": 0.825
+    }
+  },
+  "errors": [
+    "588940: eastmoney: missing price, prior close or original timestamp",
+    "588940: tencent: quote is stale",
+    "588940 etf_daily: insufficient daily bars",
+    "588940 etf_daily_tencent: Tencent daily K-line unavailable",
+    "513650: eastmoney: missing price, prior close or original timestamp",
+    "513650: tencent: quote is stale",
+    "513650 etf_daily: insufficient daily bars",
+    "513650 etf_daily_tencent: Tencent daily K-line unavailable"
+  ],
+  "warnings": [
+    "PUBLIC QUOTES MAY BE DELAYED",
+    "Unverified IOPV is intentionally null; never infer current premium."
+  ],
+  "new_predictions": [],
+  "new_settlements": [],
+  "stats": {
+    "SPX_09": {
+      "settled": 0,
+      "wins": 0,
+      "losses": 0,
+      "accuracy_pct": null,
+      "locked": 0
+    },
+    "SPX_14": {
+      "settled": 2,
+      "wins": 2,
+      "losses": 0,
+      "accuracy_pct": 100.0,
+      "locked": 2
+    },
+    "588940_09": {
+      "settled": 0,
+      "wins": 0,
+      "losses": 0,
+      "accuracy_pct": null,
+      "locked": 0
+    },
+    "588940_14": {
+      "settled": 1,
+      "wins": 1,
+      "losses": 0,
+      "accuracy_pct": 100.0,
+      "locked": 1
+    },
+    "paper_t": {
+      "closed": 0,
+      "wins": 0,
+      "losses": 0,
+      "accuracy_pct": null,
+      "source": "no_verified_iopv_no_simulated_fills"
+    },
+    "legacy_chatgpt_history": "NOT_IMPORTED_NOT_OVERWRITTEN"
+  },
+  "health": {
+    "etf_588940_fresh": false,
+    "etf_513650_fresh": false,
+    "spx_close_available": true,
+    "es_available": true,
+    "verified_iopv_available": false
+  }
+}
