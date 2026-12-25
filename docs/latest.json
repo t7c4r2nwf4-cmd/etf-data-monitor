@@ -1,6 +1,6 @@
 {
   "schema": "etf-feed-v2",
-  "collected_at": "2026-12-25T22:49:51.836240+08:00",
+  "collected_at": "2026-12-25T23:41:45.631674+08:00",
   "slot": "other",
   "quotes": {
     "588940": {
@@ -12,7 +12,7 @@
       "turnover_cny": null,
       "code": "588940",
       "pct_change": -1.994,
-      "age_minutes": 395.03,
+      "age_minutes": 446.93,
       "is_fresh": false,
       "during_exchange_session": false,
       "state": "outside_exchange_session",
@@ -28,7 +28,7 @@
       "turnover_cny": null,
       "code": "513650",
       "pct_change": 0.668,
-      "age_minutes": 394.88,
+      "age_minutes": 446.78,
       "is_fresh": false,
       "during_exchange_session": false,
       "state": "outside_exchange_session",
@@ -225,13 +225,13 @@
   "us": {
     "es": {
       "symbol": "ES=F",
-      "price": 7496.5,
+      "price": 7496.75,
       "bar_time": "2026-12-24T12:55:00-05:00",
       "source": "yfinance_unofficial",
       "bar_interval": "5m",
       "previous_bar_close": 7490.75,
-      "change_vs_prev_bar_pct": 0.077,
-      "age_minutes": 1254.9,
+      "change_vs_prev_bar_pct": 0.08,
+      "age_minutes": 1306.8,
       "is_fresh": false
     },
     "vix": {
@@ -242,18 +242,18 @@
       "bar_interval": "5m",
       "previous_bar_close": 14.82,
       "change_vs_prev_bar_pct": 0.0,
-      "age_minutes": 1234.9,
+      "age_minutes": 1286.8,
       "is_fresh": false
     },
     "usdcny": {
       "symbol": "CNY=X",
       "price": 6.6703,
-      "bar_time": "2026-12-25T14:45:00+00:00",
+      "bar_time": "2026-12-25T15:35:00+00:00",
       "source": "yfinance_unofficial",
       "bar_interval": "5m",
       "previous_bar_close": 6.6703,
       "change_vs_prev_bar_pct": 0.0,
-      "age_minutes": 4.9,
+      "age_minutes": 6.8,
       "is_fresh": true
     },
     "tnx": {
@@ -264,7 +264,7 @@
       "bar_interval": "5m",
       "previous_bar_close": 5.03,
       "change_vs_prev_bar_pct": 0.04,
-      "age_minutes": 1194.9,
+      "age_minutes": 1246.8,
       "is_fresh": false
     },
     "semis": {
@@ -275,7 +275,7 @@
       "bar_interval": "1d",
       "previous_bar_close": 9831.26953,
       "change_vs_prev_bar_pct": -0.895,
-      "age_minutes": 2029.9,
+      "age_minutes": 2081.8,
       "is_fresh": true
     },
     "es_daily": {
@@ -286,7 +286,7 @@
       "bar_interval": "1d",
       "previous_bar_close": 7441.5,
       "change_vs_prev_bar_pct": 0.709,
-      "age_minutes": 2029.9,
+      "age_minutes": 2081.8,
       "is_fresh": true
     },
     "spx": {
