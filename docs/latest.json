@@ -1,37 +1,37 @@
 {
   "schema": "etf-feed-v2",
-  "collected_at": "2026-12-28T14:33:18.468820+08:00",
-  "slot": "1430",
+  "collected_at": "2026-12-28T22:23:23.125210+08:00",
+  "slot": "other",
   "quotes": {
     "588940": {
-      "price": 0.627,
+      "price": 0.625,
       "prev_close": 0.639,
-      "quote_time": "2026-12-28T14:33:20+08:00",
+      "quote_time": "2026-12-28T16:14:44+08:00",
       "source": "tencent_fallback",
-      "volume": 2817930.0,
+      "volume": 3202027.0,
       "turnover_cny": null,
       "code": "588940",
-      "pct_change": -1.878,
-      "age_minutes": -0.03,
+      "pct_change": -2.191,
+      "age_minutes": 368.65,
       "is_fresh": false,
-      "during_exchange_session": true,
-      "state": "stale_during_session",
+      "during_exchange_session": false,
+      "state": "outside_exchange_session",
       "iopv": null,
       "premium_pct": null
     },
     "513650": {
-      "price": 1.949,
+      "price": 1.943,
       "prev_close": 1.96,
-      "quote_time": "2026-12-28T14:33:22+08:00",
+      "quote_time": "2026-12-28T16:14:37+08:00",
       "source": "tencent_fallback",
-      "volume": 1881855.0,
+      "volume": 2112045.0,
       "turnover_cny": null,
       "code": "513650",
-      "pct_change": -0.561,
-      "age_minutes": -0.06,
+      "pct_change": -0.867,
+      "age_minutes": 368.77,
       "is_fresh": false,
-      "during_exchange_session": true,
-      "state": "stale_during_session",
+      "during_exchange_session": false,
+      "state": "outside_exchange_session",
       "iopv": null,
       "premium_pct": null
     }
@@ -116,7 +116,7 @@
       },
       {
         "date": "2026-12-28",
-        "close": 0.63
+        "close": 0.625
       }
     ],
     "513650": [
@@ -198,7 +198,7 @@
       },
       {
         "date": "2026-12-28",
-        "close": 1.949
+        "close": 1.943
       }
     ]
   },
@@ -209,47 +209,47 @@
   "us": {
     "es": {
       "symbol": "ES=F",
-      "price": 7468.75,
-      "bar_time": "2026-12-28T01:20:00-05:00",
+      "price": 7462.5,
+      "bar_time": "2026-12-28T09:10:00-05:00",
       "source": "yfinance_unofficial",
       "bar_interval": "5m",
-      "previous_bar_close": 7466.75,
+      "previous_bar_close": 7460.5,
       "change_vs_prev_bar_pct": 0.027,
-      "age_minutes": 13.3,
+      "age_minutes": 13.4,
       "is_fresh": true
     },
     "vix": {
       "symbol": "^VIX",
-      "price": 14.82,
-      "bar_time": "2026-12-24T12:15:00-06:00",
+      "price": 16.92,
+      "bar_time": "2026-12-28T08:05:00-06:00",
       "source": "yfinance_unofficial",
       "bar_interval": "5m",
-      "previous_bar_close": 14.82,
-      "change_vs_prev_bar_pct": 0.0,
-      "age_minutes": 5058.3,
-      "is_fresh": false
+      "previous_bar_close": 16.91,
+      "change_vs_prev_bar_pct": 0.059,
+      "age_minutes": 18.4,
+      "is_fresh": true
     },
     "usdcny": {
       "symbol": "CNY=X",
-      "price": 6.6829,
-      "bar_time": "2026-12-28T06:30:00+00:00",
+      "price": 6.6705,
+      "bar_time": "2026-12-28T14:20:00+00:00",
       "source": "yfinance_unofficial",
       "bar_interval": "5m",
-      "previous_bar_close": 6.6831,
-      "change_vs_prev_bar_pct": -0.003,
-      "age_minutes": 3.3,
+      "previous_bar_close": 6.6705,
+      "change_vs_prev_bar_pct": 0.0,
+      "age_minutes": 3.4,
       "is_fresh": true
     },
     "tnx": {
       "symbol": "^TNX",
-      "price": 5.032,
-      "bar_time": "2026-12-24T12:55:00-06:00",
+      "price": 5.024,
+      "bar_time": "2026-12-28T08:05:00-06:00",
       "source": "yfinance_unofficial",
       "bar_interval": "5m",
-      "previous_bar_close": 5.03,
-      "change_vs_prev_bar_pct": 0.04,
-      "age_minutes": 5018.3,
-      "is_fresh": false
+      "previous_bar_close": 5.019,
+      "change_vs_prev_bar_pct": 0.1,
+      "age_minutes": 18.4,
+      "is_fresh": true
     },
     "semis": {
       "symbol": "^SOX",
@@ -259,18 +259,18 @@
       "bar_interval": "1d",
       "previous_bar_close": 9831.26953,
       "change_vs_prev_bar_pct": -0.895,
-      "age_minutes": 5853.3,
+      "age_minutes": 6323.4,
       "is_fresh": false
     },
     "es_daily": {
       "symbol": "ES=F",
-      "price": 7468.75,
+      "price": 7462.5,
       "bar_time": "2026-12-28T00:00:00-05:00",
       "source": "yfinance_unofficial",
       "bar_interval": "1d",
       "previous_bar_close": 7494.25,
-      "change_vs_prev_bar_pct": -0.34,
-      "age_minutes": 93.3,
+      "change_vs_prev_bar_pct": -0.424,
+      "age_minutes": 563.4,
       "is_fresh": true
     },
     "spx": {
